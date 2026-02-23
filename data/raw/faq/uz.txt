@@ -1,0 +1,172 @@
+SOURCE: Blogix FAQ
+FORMAT: RAG_TEXT_V1
+LANG: UZ
+
+[ROLE=common]
+
+Q: Blogix nima?
+A: Blogix — Telegram, Instagram va YouTube’dagi ommaviy va shaxsiy maydonlarda reklama nashrlarini joylashtirish uchun onlayn platforma. Platforma reklama beruvchilar va maydon egalari o‘rtasida vositachi bo‘lib ishlaydi hamda texnik infratuzilma, to‘lovlar, muddatlarni nazorat qilish va hujjat almashinuvini ta’minlaydi.
+
+Q: Blogix qanday funksiyalarni bajaradi?
+A: Blogix:
+— maydonlar katalogini taqdim etadi;
+— reklama beruvchining mablag‘larini band qilinishini ta’minlaydi;
+— joylashtirish shartlarini (format, muddatlar, narx) belgilaydi;
+— nashr etilganlik faktini nazorat qiladi;
+— tomonlar o‘rtasida hisob-kitoblarni tashkil qiladi;
+— hisobotlar va yakunlovchi hujjatlarni shakllantiradi.
+
+Q: Blogix’ning afzalligi nimada?
+A: Platforma reklama joylashtirilmasligi xavfini kamaytiradi, reklamani sotib olish jarayonini avtomatlashtiradi va reklama beruvchi bilan maydon egasi o‘rtasidagi to‘g‘ridan-to‘g‘ri hisob-kitoblarni istisno qiladi.
+
+Q: Blogix qanday kafolatlar beradi?
+A: Reklama beruvchiga mablag‘ning 100% qaytarilishi kafolatlanadi, agar:
+— maydon egasi buyurtmani qabul qilmagan bo‘lsa;
+— nashr joylashtirilmagan bo‘lsa;
+— joylashtirish buyurtmaning belgilangan shartlariga muvofiq kelmasa.
+
+Q: «Xavfsiz bitim» qanday ishlaydi?
+A: Reklama beruvchining mablag‘lari balansdan yechiladi va Blogix tomonidan band qilinadi. Pul maydon egasiga faqat buyurtma shartlari bajarilgandan va joylashtirish tasdiqlanganidan keyin yoki reglament bo‘yicha avtomatik tasdiqlanganidan so‘ng o‘tkaziladi.
+
+Q: Oferta aksepti nima degani?
+A: Oferta aksepti — bu ro‘yxatdan o‘tishda, platformadan foydalanishda yoki EHM (Elektron hujjat almashinuvi) orqali hujjatlarni imzolashda sodir bo‘ladigan xizmatning barcha shartlariga yuridik jihatdan ahamiyatli rozilikdir. Shartlarni qisman qabul qilishning imkoni yo‘q.
+
+Q: Tomonlar o‘rtasidagi munosabatlarni qaysi hujjat tartibga soladi?
+A: Munosabatlar Blogix ommaviy ofertasi bilan tartibga solinadi. Hujjat almashinuvi didox.uz EHM tizimi orqali amalga oshiriladi. Qog‘oz hujjatlardan foydalanilmaydi.
+
+Q: Blogix bilan qanday bog‘lanish mumkin?
+A: Aloqa faqat quyidagilar orqali amalga oshiriladi:
+— Telegram qo‘llab-quvvatlash boti;
+— Telegram-kanal;
+— Blogix rasmiy saytidagi onlayn-chat.
+
+Q: Servis komissiyasi qancha?
+A: Blogix komissiyasi har bir joylashtirish qiymatidan 12% ni tashkil qiladi.
+
+
+[ROLE=advertiser]
+
+Q: Blogix orqali reklamani qanday joylashtirish mumkin?
+A: Harakatlar tartibi:
+1. Tizimda ro‘yxatdan o‘tish.
+2. Katalogdan maydonlarni tanlash.
+3. Maydonlarni savatga qo‘shish.
+4. Joylashtirish formati va sanalarini tanlash.
+5. Reklama materialini yaratish.
+6. Buyurtma uchun to‘lov qilish.
+7. Maydon egalari tomonidan buyurtma qabul qilinishini kutish.
+
+Q: Kanallarni tanlash uchun kim javobgar?
+A: Mustaqil ishlaganda kanallarni tanlash uchun javobgarlik reklama beruvchining zimmasida bo‘ladi. «Tayyor yechimlar» (Запуск под ключ) xizmatida tanlovni Blogix amalga oshiradi.
+
+Q: Reklama qancha turadi?
+A: Har bir joylashtirish narxi belgilangan va katalogda ko‘rsatilgan. Narx maydon egasi tomonidan belgilanadi va buyurtma to‘langanidan keyin o‘zgarmaydi.
+
+Q: Balansni qanday to‘ldirish mumkin?
+A: Mavjud usullar:
+— Payme;
+— Click;
+— didox.uz EHM orqali shartnoma bo‘yicha pul o‘tkazish.
+
+Q: 1/24, 2/48 va h.k. formatlari nimani anglatadi?
+A: Format quyidagilarni ko‘rsatadi:
+— birinchi raqam — postning topda (zakrepda) turish soatlari soni;
+— ikkinchi raqam — postning kanal tasmasida (lenta) turish soatlari soni.
+Misol: 1/24 = 1 soat topda va 24 soat tasmada.
+
+Q: Pul yechildi, lekin post nashr etilmadi. Nima uchun?
+A: Mablag‘lar rezervda (band qilingan). Bo‘lishi mumkin bo‘lgan sabablar:
+— buyurtma hali kanal egasi tomonidan qabul qilinmagan (24 soatgacha);
+— qabul qilinganidan keyin kanal egasida nashr etish uchun 36 soatgacha vaqt bor.
+
+Q: Agar buyurtma qabul qilinmasa-chi?
+A: Agar kanal egasi 24 soat ichida buyurtmani qabul qilmasa, buyurtma avtomatik ravishda bekor qilinadi va mablag‘lar reklama beruvchining balansiga qaytariladi.
+
+Q: Agar kanal joylashtirishni rad etsa-chi?
+A: Rad etilgan taqdirda, mablag‘lar 24 soat ichida reklama beruvchining balansiga qaytariladi.
+
+Q: Reklama qachon paydo bo‘ladi?
+A: Maksimal muddatlar:
+— buyurtmani qabul qilish: 24 soatgacha;
+— qabul qilinganidan keyin nashr etish: 36 soatgacha.
+
+Q: Katalog va «Tayyor yechimlar» o‘rtasidagi farq nimada?
+A: Katalog — reklama beruvchi kampaniyani mustaqil boshqaradi.
+«Tayyor yechimlar» (Запуск под ключ) — barcha harakatlarni (tanlash, mediaplan, joylashtirish) Blogix menejeri bajaradi.
+
+Q: Mediaplanni o‘zgartirish mumkinmi?
+A: Ha, faqat u reklama beruvchi tomonidan tasdiqlanguniga qadar va faqat «Standart» hamda «Kompleks» tariflarida.
+
+Q: Hisobotlar qachon taqdim etiladi?
+A: Kampaniya yakunlangach, reklama beruvchi quyidagilarni oladi:
+— joylashtirishlar bo‘yicha hisobot;
+— hisob-faktura;
+— didox.uz orqali bajarilgan ishlar dalolatnomasi.
+
+Q: «Tayyor yechimlar» xizmati bo‘yicha pulni qaytarish mumkinmi?
+A: Yo‘q, mediaplan tasdiqlanganidan keyin. Pulni qaytarish faqat Blogix’ning aybi isbotlanganda yoki fors-major holatlarida mumkin.
+
+
+[ROLE=blogger]
+
+Q: Blogix katalogiga kanalni qanday qo‘shish mumkin?
+A: Ro‘yxatdan o‘tish, maydon egasi rejimiga o‘tish va shaxsiy kabinet orqali kanalni qo‘shish kerak. Kanal avtomatik ravishda moderatsiyaga yuboriladi.
+
+Q: Moderatsiya qancha davom etadi?
+|A: Moderatsiya muddati — ariza topshirilgan vaqtdan boshlab 36 soatgacha.
+
+Q: Qanday sabablarga ko‘ra kanal rad etilishi mumkin?
+A: Quyidagi omillardan kamida bittasi mavjud bo‘lganda kanal rad etiladi:
+— obunachilar soni 1000 dan kam;
+— nakrutka (soxta obunachilar) shubhasi;
+— platforma tomonidan blokirovkalar yoki cheklovlar;
+— taqiqlangan yoki noqonuniy kontent.
+
+Q: Kanal ma’lumotlarini qanday o‘zgartirish mumkin?
+A: Tahrirlash «Mening kanallarim» bo‘limida mavjud. O‘zgarishlar qayta moderatsiyani talab qilishi mumkin.
+
+Q: Reklama posti qancha vaqt turadi?
+A: Standart bo‘yicha — 1 soat topda va 24 soat tasmada, agar buyurtmada boshqa format ko‘rsatilmagan bo‘lsa.
+
+Q: Kanal egasidan qancha komissiya ushlab qolinadi?
+A: Blogix har bir joylashtirish qiymatidan 12% miqdorida komissiya ushlab qoladi. Komissiya kanal egasining daromadi hisoblanganda avtomatik ravishda chegirib tashланadi.
+
+Q: Bloggerlar uchun platforma komissiyasi qancha?
+A: Bloggerlar (kanal egalari) uchun komissiya har bir joylashtirish qiymatidan 12% ni tashkil qiladi.
+
+Q: Kanal egasi bitta joylashtirishdan qancha daromad oladi?
+A: Kanal egasi joylashtirish qiymatining 88% qismini oladi. 12% Blogix platformasi tomonidan komissiya sifatida ushlab qolinadi.
+
+Q: Kanal egasining daromadi qanday hisoblanadi?
+A: Kanal egasining daromadi joylashtirish qiymatidan Blogix’ning 12% miqdoridagi komissiyasi chegirib tashlanganiga teng.
+
+Q: Mablag‘larni qanday yechib olish mumkin?
+A: Maydon egasining shaxsiy kabinetidagi «Mablag‘larni yechib olish» bo‘limi orqali.
+
+Q: To‘lovlar qachon amalga oshiriladi?
+A: Arizalarni qayta ishlash: dushanba, chorshanba, juma.
+Haqiqiy tushish muddati: 1 dan 3 bank ish kunigacha.
+
+Q: Bajarilgan buyurtma uchun to‘lov qachon amalga oshadi?
+A: To‘lov tasdiqlanadi:
+— reklama beruvchi tomonidan tasdiqlanganidan so‘ng darhol;
+— yoki nashr etilganidan 72 soat o‘tgach, agar shikoyat tushmagan bo‘lsa, avtomatik tarzda.
+
+Q: Nima uchun kanal katalogdan chiqarib tashlanishi mumkin?
+A: Asoslar:
+— firibgarlikda gumon qilinishi;
+— obunachilar sonining minimal chegaradan keskin tushib ketishi;
+— xizmat ko‘rsatish qoidalari yoki oferta shartlarining buzilishi.
+
+Q: Telegram-botni nima uchun ulash kerak?
+A: Bot quyidagilar haqida bildirishnomalar olish uchun majburiydir:
+— yangi buyurtmalar;
+— joylashtirish holatlari (status);
+— balans;
+— platformaning tizimli voqealari.
+
+Q: Kanal egasi tomonidan qanday hujjatlar imzolanadi?
+A: Imzolanadi:
+— ommaviy oferta va xizmat ko‘rsatish qoidalari;
+— hisob-fakturalar va bajarilgan ishlar dalolatnomasi.
+Hujjat almashinuvi didox.uz EHM tizimi orqali amalga oshiriladi.

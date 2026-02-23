@@ -1,0 +1,154 @@
+[
+  {
+    "question": "Что такое Blogix?",
+    "expected": "Blogix — онлайн-платформа (посредник) для размещения рекламы в Telegram, Instagram и YouTube. Обеспечивает техническую инфраструктуру, оплату и документооборот.",
+    "actual": "Blogix — это онлайн-платформа для размещения рекламных публикаций на публичных и приватных площадках в Telegram, Instagram и YouTube. Платформа выступает посредником между рекламодателями и владельцами площадок, обеспечивая техническую инфраструктуру, оплату, контроль сроков и документооборот.",
+    "score": 0.9718884229660034,
+    "status": "✅",
+    "detected_lang": "RU"
+  },
+  {
+    "question": "Blogix nima?",
+    "expected": "Blogix — Telegram, Instagram va YouTube’da reklama joylashtirish uchun onlayn platforma. U vositachi bo‘lib, to‘lovlar va hujjat almashinuvini ta’minlaydi.",
+    "actual": "Blogix — Telegram, Instagram va YouTube’dagi ommaviy va shaxsiy maydonlarda reklama nashrlarini joylashtirish uchun onlayn platforma. Platforma reklama beruvchilar va maydon egalari o‘rtasida vositachi bo‘lib ishlaydi hamda texnik infratuzilma, to‘lovlar, muddatlarni nazorat qilish va hujjat almashinuvini ta’minlaydi.",
+    "score": 0.7543773055076599,
+    "status": "✅",
+    "detected_lang": "UZ"
+  },
+  {
+    "question": "What is Blogix?",
+    "expected": "Blogix is an online platform for advertising on Telegram, Instagram, and YouTube, acting as an intermediary providing infrastructure and payments.",
+    "actual": "Blogix is an online platform that helps advertisers place ads on public and private platforms such as Telegram, Instagram, and YouTube. It acts as an intermediary between advertisers and platform owners, handling technical infrastructure, payments, timing control, and document flow.",
+    "score": 0.9250935316085815,
+    "status": "✅",
+    "detected_lang": "EN"
+  },
+  {
+    "question": "Как работает «Безопасная сделка»?",
+    "expected": "Средства рекламодателя резервируются Blogix и переводятся владельцу площадки только после выполнения условий заказа и подтверждения размещения.",
+    "actual": "Средства рекламодателя списываются с баланса и резервируются Blogix. Деньги переводятся владельцу площадки только после выполнения условий заказа и подтверждения размещения либо автоматического подтверждения по регламенту.",
+    "score": 0.894884467124939,
+    "status": "✅",
+    "detected_lang": "RU"
+  },
+  {
+    "question": "«Xavfsiz bitim» qanday ishlaydi?",
+    "expected": "Mablag‘lar Blogix tomonidan band qilinadi va faqat buyurtma shartlari bajarilib, nashr tasdiqlanganidan keyin maydon egasiga o‘tkaziladi.",
+    "actual": "«Xavfsiz bitim» — reklama beruvchining mablag‘lari balansdan yechiladi va Blogix tomonidan band qilinadi. Pul maydon egasiga faqat buyurtma shartlari bajarilgandan va joylashtirish tasdiqlanganidan keyin yoki reglament bo‘yicha avtomatik tasdiqlanganidan so‘ng o‘tkaziladi.",
+    "score": 0.5660454034805298,
+    "status": "❌",
+    "detected_lang": "UZ"
+  },
+  {
+    "question": "Как пополнить баланс?",
+    "expected": "Доступные способы: Payme, Click, а также безналичный расчёт по договору через ЭДО didox.uz.",
+    "actual": "Для пополнения баланса можно использовать следующие способы:\n\n- Payme;\n- Click;\n- безналичный расчёт по договору через ЭДО didox.uz.\n\nВсе операции выполняются через личный кабинет владельца площадки.",
+    "score": 0.7237794399261475,
+    "status": "✅",
+    "detected_lang": "RU"
+  },
+  {
+    "question": "Balansni qanday to‘ldirish mumkin?",
+    "expected": "Mavjud usullar: Payme, Click va didox.uz EHM orqali shartnoma bo‘yicha pul o‘tkazish.",
+    "actual": "Balansni to‘ldirish uchun quyidagi usullar mavjud:\n\n— Payme;\n— Click;\n— didox.uz EHM orqali shartnoma bo‘yicha pul o‘tkazish.",
+    "score": 0.7303625345230103,
+    "status": "✅",
+    "detected_lang": "UZ"
+  },
+  {
+    "question": "Что означают форматы 1/24 или 2/48?",
+    "expected": "Первое число — часы в топе (закрепе), второе — общее время нахождения поста в ленте канала.",
+    "actual": "Форматы, такие как 1/24 или 2/48, указывают на сроки размещения поста:\n\n— **Первое число** — количество часов, что пост будет находиться в **топе (закрепе)**;  \n— **Второе число** — количество часов, что пост будет находиться в **ленте канала**.\n\nПример:  \n**1/24** — 1 час в топе + 24 часа в ленте.  \n**2/48** — 2 часа в топе + 48 часов в ленте.",
+    "score": 0.6598074436187744,
+    "status": "❌",
+    "detected_lang": "RU"
+  },
+  {
+    "question": "1/24 yoki 2/48 formatlari nimani anglatadi?",
+    "expected": "Birinchi raqam — postning topda turish soati, ikkinchisi — kanal tasmasida turish soati.",
+    "actual": "1/24 va 2/48 formatlari reklama postining turish muddatlarini ko‘rsatadi:\n\n— Birinchi raqam — postning topda (zakrepda) turish soatlari soni;  \n— Ikkinchi raqam — postning kanal tasmasida (lenta) turish soatlari soni.\n\nMisol: 1/24 = 1 soat topda va 24 soat tasmada.",
+    "score": 0.5958569049835205,
+    "status": "❌",
+    "detected_lang": "UZ"
+  },
+  {
+    "question": "Какая комиссия Blogix для блогеров?",
+    "expected": "Комиссия для блогеров составляет 12% от стоимости каждого размещения.",
+    "actual": "Комиссия для блогеров составляет 12% от стоимости каждого размещения.",
+    "score": 1.0,
+    "status": "✅",
+    "detected_lang": "RU"
+  },
+  {
+    "question": "Bloggerlar uchun platforma komissiyasi qancha?",
+    "expected": "Bloggerlar (kanal egalari) uchun komissiya har bir joylashtirish qiymatidan 12% ni tashkil qiladi.",
+    "actual": "Bloggerlar (kanal egalari) uchun komissiya har bir joylashtirish qiymatidan 12% ni tashkil qiladi.",
+    "score": 1.0000001192092896,
+    "status": "✅",
+    "detected_lang": "UZ"
+  },
+  {
+    "question": "What is the Blogix commission for bloggers?",
+    "expected": "The commission for bloggers is 12% of the cost of each placement.",
+    "actual": "The Blogix commission for bloggers is 12% of the cost of each placement.",
+    "score": 0.9250726699829102,
+    "status": "✅",
+    "detected_lang": "EN"
+  },
+  {
+    "question": "Когда приходят выплаты?",
+    "expected": "Заявки обрабатываются по понедельникам, средам и пятницам. Зачисление занимает от 1 до 3 банковских дней.",
+    "actual": "Выплаты производятся **по дням недели: понедельник, среда, пятница**.  \nФактическое зачисление на баланс — **от 1 до 3 банковских дней** после обработки заявки.",
+    "score": 0.886167585849762,
+    "status": "✅",
+    "detected_lang": "RU"
+  },
+  {
+    "question": "Pullar qachon keladi?",
+    "expected": "Arizalar dushanba, chorshanba va juma kunlari ko‘rib chiqiladi. Mablag‘ tushishi 1 dan 3 bank ish kunigacha davom etadi.",
+    "actual": "Pullar — bu reklama beruvchining balansiga qaytariladi. Agar kanal egasi buyurtmani 24 soat ichida qabul qilmasa, ya’ni buyurtma bekor qilinadi, va pullar reklama beruvchining balansiga qaytariladi. Shuningdek, agar kanal joylashtirishni rad etsa, pul 24 soat ichida reklama beruvchining balansiga qaytariladi.",
+    "score": 0.09409382939338684,
+    "status": "❌",
+    "detected_lang": "UZ"
+  },
+  {
+    "question": "Когда подтверждается оплата за выполненный заказ?",
+    "expected": "Сразу после подтверждения рекламодателем или автоматически через 72 часа после публикации, если не поступило жалоб.",
+    "actual": "Оплата подтверждается:  \n— сразу после подтверждения рекламодателем;  \n— либо автоматически через 72 часа после публикации, если жалоб не поступило.",
+    "score": 0.9412743449211121,
+    "status": "✅",
+    "detected_lang": "RU"
+  },
+  {
+    "question": "Bajarilgan buyurtma uchun to‘lov qachon amalga oshadi?",
+    "expected": "Reklama beruvchi tasdiqlaganidan keyin yoki nashr etilganidan 72 soat o‘tgach avtomatik ravishda (shikoyat bo‘lmasa).",
+    "actual": "To‘lov tasdiqlanadi:\n— reklama beruvchi tomonidan tasdiqlanganidan so‘ng darhol;\n— yoki nashr etilganidan 72 soat o‘tgach, agar shikoyat tushmagan bo‘lsa, avtomatik tarzda.",
+    "score": 0.8496975898742676,
+    "status": "✅",
+    "detected_lang": "UZ"
+  },
+  {
+    "question": "Какие требования к каналам для модерации?",
+    "expected": "Не менее 1000 подписчиков, отсутствие накруток, блокировок и запрещённого контента.",
+    "actual": "Для модерации канал должен соответствовать следующим требованиям:\n\n- **Не менее 1000 подписчиков** — минимальный порог для входа в каталог.  \n- **Нет подозрений на накрутку** — платформа проверяет на искусственное увеличение подписчиков.  \n- **Нет блокировок или ограничений** — канал должен быть активным и не запрещён на платформе.  \n- **Контент должен быть легальным и соответствовать правилам** — запрещён нелегальный, спам, агрессивный или нарушительный контент.  \n\nМодерация длится до 36 часов с момента подачи заявки.",
+    "score": 0.6432151794433594,
+    "status": "❌",
+    "detected_lang": "RU"
+  },
+  {
+    "question": "Kanalni rad etish sabablari qanday?",
+    "expected": "Obunachilar 1000 dan kamligi, nakrutka shubhasi, blokirovkalar yoki taqiqlangan kontent.",
+    "actual": "Kanal rad etilish sababi — bu kanal egasi tomonidan 36 soat ichida nashr etish uchun 36 soatgacha vaqt borligi yoki buyurtma hali kanal egasi tomonidan qabul qilinmagan bo‘lishi (24 soatgacha). Bu sabablardan biri bo‘lishi mumkin.",
+    "score": 0.3127603232860565,
+    "status": "❌",
+    "detected_lang": "UZ"
+  },
+  {
+    "question": "Как связаться с поддержкой?",
+    "expected": "Исключительно через Telegram-бот поддержки, Telegram-канал или онлайн-чат на официальном сайте.",
+    "actual": "Связаться с поддержкой можно через:\n\n— Telegram-бот поддержки;  \n— Telegram-канал;  \n— онлайн-чат на официальном сайте Blogix.",
+    "score": 0.7872875928878784,
+    "status": "✅",
+    "detected_lang": "RU"
+  }
+]

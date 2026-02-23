@@ -1,0 +1,172 @@
+SOURCE: Blogix FAQ
+FORMAT: RAG_TEXT_V1
+LANG: EN
+
+[ROLE=common]
+
+Q: What is Blogix?
+A: Blogix is an online platform for placing advertising publications on public and private platforms in Telegram, Instagram, and YouTube. The platform acts as an intermediary between advertisers and platform owners and provides technical infrastructure, payment, timing control, and document flow.
+
+Q: What functions does Blogix perform?
+A: Blogix:
+— provides a catalog of platforms;
+— ensures reservation of advertiser funds;
+— fixes placement conditions (format, timing, cost);
+— controls the fact of publication;
+— organizes settlements between parties;
+— generates reports and closing documents.
+
+Q: What is the advantage of Blogix?
+A: The platform reduces the risks of non-placement of advertising, automates the process of buying advertising, and excludes direct settlements between the advertiser and the platform owner.
+
+Q: What guarantees does Blogix provide?
+A: A 100% refund is guaranteed to the advertiser if:
+— the platform owner did not accept the order;
+— the publication was not placed;
+— the placement does not correspond to the fixed conditions of the order.
+
+Q: How does the "Secure Deal" work?
+A: The advertiser's funds are deducted from the balance and reserved by Blogix. Money is transferred to the platform owner only after fulfilling the order conditions and confirming the placement or automatic confirmation according to the regulations.
+
+Q: What does "acceptance of the offer" mean?
+A: Acceptance of the offer is a legally significant consent to all the conditions of the service, which occurs during registration, use of the platform, or signing documents through EDO. Partial acceptance of the terms is impossible.
+
+Q: What document regulates the relationship of the parties?
+A: Relationships are regulated by the Blogix public offer. Document flow is carried out through EDO didox.uz. Paper documents are not used.
+
+Q: How to contact Blogix?
+A: Communication is carried out exclusively through:
+— Telegram support bot;
+— Telegram channel;
+— online chat on the official Blogix website.
+
+Q: What is the service commission?
+A: The Blogix commission is 12% of the cost of each placement.
+
+
+[ROLE=advertiser]
+
+Q: How to place an advertisement through Blogix?
+A: Procedure:
+1. Registration in the system.
+2. Selection of platforms in the catalog.
+3. Adding platforms to the cart.
+4. Selection of placement format and dates.
+5. Creation of advertising material.
+6. Payment for the order.
+7. Waiting for the order to be accepted by the platform owners.
+
+Q: Who is responsible for selecting channels?
+A: When working independently, the responsibility for choosing channels lies with the advertiser. In the "Turnkey Launch" service, the selection is performed by Blogix.
+
+Q: How much does advertising cost?
+A: The cost of each placement is fixed and indicated in the catalog. The price is set by the platform owner and does not change after the order is paid.
+
+Q: How to top up the balance?
+A: Available methods:
+— Payme;
+— Click;
+— non-cash payment under the contract through EDO didox.uz.
+
+Q: What do formats 1/24, 2/48, etc., mean?
+A: The format indicates:
+— the first number — the number of hours the post stays in the top (pinned);
+— the second number — the number of hours the post stays in the channel's feed.
+Example: 1/24 = 1 hour in the top and 24 hours in the feed.
+
+Q: The money was deducted, but the post is not published. Why?
+A: The funds are in reserve. Possible reasons:
+— the order has not yet been accepted by the channel owner (up to 24 hours);
+— after acceptance, the owner has up to 36 hours to publish.
+
+Q: What if the order is not accepted?
+A: If the channel owner has not accepted the order within 24 hours, the order is automatically canceled, and the funds are returned to the advertiser's balance.
+
+Q: What if the channel refused placement?
+A: In case of refusal, the funds are returned to the advertiser's balance within 24 hours.
+
+Q: When does the advertisement appear?
+A: Maximum terms:
+— order acceptance: up to 24 hours;
+— publication after acceptance: up to 36 hours.
+
+Q: What is the difference between the catalog and "Turnkey Launch"?
+A: Catalog — the advertiser independently manages the campaign.
+"Turnkey Launch" — all actions (selection, media plan, placement) are performed by a Blogix manager.
+
+Q: Can the media plan be changed?
+A: Yes, only until its approval by the advertiser and only in the "Standard" and "Comprehensive" tariffs.
+
+Q: When are reports provided?
+A: After the completion of the campaign, the advertiser receives:
+— a report on placements;
+— invoice;
+— act of completed work through didox.uz.
+
+Q: Is a refund possible for the "Turnkey Launch" service?
+A: No, after the media plan is approved. A refund is possible only in case of proven fault of Blogix or in case of force majeure circumstances.
+
+
+[ROLE=blogger]
+
+Q: How to add a channel to the Blogix catalog?
+A: You must register, switch to the platform owner mode, and add the channel through your personal cabinet. The channel is sent for moderation automatically.
+
+Q: How long does moderation last?
+A: The moderation period is up to 36 hours from the moment of application.
+
+Q: For what reasons can a channel be rejected?
+A: A channel is rejected if at least one of the factors is present:
+— fewer than 1000 subscribers;
+— suspicion of cheating;
+— blocking or restrictions by the platform;
+— prohibited or illegal content.
+
+Q: How to change channel data?
+A: Editing is available in the "My Channels" section. Changes may require re-moderation.
+
+Q: How long does an advertising post stay up?
+A: By default — 1 hour in the top and 24 hours in the feed, unless another format is specified in the order.
+
+Q: What commission is held from the channel owner?
+A: Blogix holds a commission of 12% of the cost of each placement. The commission is deducted automatically when calculating the income of the channel owner.
+
+Q: What is the Blogix commission for bloggers?
+A: The commission for bloggers is 12% of the cost of each placement.
+
+Q: How much does the channel owner earn from one placement?
+A: The channel owner receives 88% of the placement cost. 12% is held by the Blogix platform as a commission.
+
+Q: How is the channel owner's income calculated?
+A: The channel owner's income is equal to the placement cost minus the Blogix commission of 12%.
+
+Q: How to withdraw funds?
+A: Through the "Withdraw Funds" section in the personal cabinet of the platform owner.
+
+Q: When are payments made?
+A: Application processing: Monday, Wednesday, Friday.
+Actual enrollment: from 1 to 3 banking days.
+
+Q: When does the payment for a completed order occur?
+A: Payment is confirmed:
+— immediately after confirmation by the advertiser;
+— or automatically 72 hours after publication if no complaints were received.
+
+Q: Why can a channel be excluded from the catalog?
+A: Grounds:
+— suspicion of fraud;
+— a sharp drop in subscribers below the minimum threshold;
+— violation of the rules of the service or the offer.
+
+Q: Why connect the Telegram bot?
+A: The bot is mandatory for receiving notifications about:
+— new orders;
+— placement statuses;
+— balance;
+— platform system events.
+
+Q: What documents are signed by the channel owner?
+A: Signed:
+— public offer and service rules;
+— invoices and acts of completed work.
+Document flow is carried out through EDO didox.uz.

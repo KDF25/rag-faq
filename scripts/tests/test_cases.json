@@ -1,0 +1,78 @@
+[
+    {
+        "question": "Что такое Blogix?",
+        "expected": "Blogix — онлайн-платформа (посредник) для размещения рекламы в Telegram, Instagram и YouTube. Обеспечивает техническую инфраструктуру, оплату и документооборот."
+    },
+    {
+        "question": "Blogix nima?",
+        "expected": "Blogix — Telegram, Instagram va YouTube’da reklama joylashtirish uchun onlayn platforma. U vositachi bo‘lib, to‘lovlar va hujjat almashinuvini ta’minlaydi."
+    },
+    {
+        "question": "What is Blogix?",
+        "expected": "Blogix is an online platform for advertising on Telegram, Instagram, and YouTube, acting as an intermediary providing infrastructure and payments."
+    },
+    {
+        "question": "Как работает «Безопасная сделка»?",
+        "expected": "Средства рекламодателя резервируются Blogix и переводятся владельцу площадки только после выполнения условий заказа и подтверждения размещения."
+    },
+    {
+        "question": "«Xavfsiz bitim» qanday ishlaydi?",
+        "expected": "Mablag‘lar Blogix tomonidan band qilinadi va faqat buyurtma shartlari bajarilib, nashr tasdiqlanganidan keyin maydon egasiga o‘tkaziladi."
+    },
+    {
+        "question": "Как пополнить баланс?",
+        "expected": "Доступные способы: Payme, Click, а также безналичный расчёт по договору через ЭДО didox.uz."
+    },
+    {
+        "question": "Balansni qanday to‘ldirish mumkin?",
+        "expected": "Mavjud usullar: Payme, Click va didox.uz EHM orqali shartnoma bo‘yicha pul o‘tkazish."
+    },
+    {
+        "question": "Что означают форматы 1/24 или 2/48?",
+        "expected": "Первое число — часы в топе (закрепе), второе — общее время нахождения поста в ленте канала."
+    },
+    {
+        "question": "1/24 yoki 2/48 formatlari nimani anglatadi?",
+        "expected": "Birinchi raqam — postning topda turish soati, ikkinchisi — kanal tasmasida turish soati."
+    },
+    {
+        "question": "Какая комиссия Blogix для блогеров?",
+        "expected": "Комиссия для блогеров составляет 12% от стоимости каждого размещения."
+    },
+    {
+        "question": "Bloggerlar uchun platforma komissiyasi qancha?",
+        "expected": "Bloggerlar (kanal egalari) uchun komissiya har bir joylashtirish qiymatidan 12% ni tashkil qiladi."
+    },
+    {
+        "question": "What is the Blogix commission for bloggers?",
+        "expected": "The commission for bloggers is 12% of the cost of each placement."
+    },
+    {
+        "question": "Когда приходят выплаты?",
+        "expected": "Заявки обрабатываются по понедельникам, средам и пятницам. Зачисление занимает от 1 до 3 банковских дней."
+    },
+    {
+        "question": "Pullar qachon keladi?",
+        "expected": "Arizalar dushanba, chorshanba va juma kunlari ko‘rib chiqiladi. Mablag‘ tushishi 1 dan 3 bank ish kunigacha davom etadi."
+    },
+    {
+        "question": "Когда подтверждается оплата за выполненный заказ?",
+        "expected": "Сразу после подтверждения рекламодателем или автоматически через 72 часа после публикации, если не поступило жалоб."
+    },
+    {
+        "question": "Bajarilgan buyurtma uchun to‘lov qachon amalga oshadi?",
+        "expected": "Reklama beruvchi tasdiqlaganidan keyin yoki nashr etilganidan 72 soat o‘tgach avtomatik ravishda (shikoyat bo‘lmasa)."
+    },
+    {
+        "question": "Какие требования к каналам для модерации?",
+        "expected": "Не менее 1000 подписчиков, отсутствие накруток, блокировок и запрещённого контента."
+    },
+    {
+        "question": "Kanalni rad etish sabablari qanday?",
+        "expected": "Obunachilar 1000 dan kamligi, nakrutka shubhasi, blokirovkalar yoki taqiqlangan kontent."
+    },
+    {
+        "question": "Как связаться с поддержкой?",
+        "expected": "Исключительно через Telegram-бот поддержки, Telegram-канал или онлайн-чат на официальном сайте."
+    }
+]
